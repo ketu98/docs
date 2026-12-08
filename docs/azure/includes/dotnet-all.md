@@ -489,6 +489,7 @@
 | Resource Management - Workload Orchestration | NuGet [1.0.1](https://www.nuget.org/packages/Azure.ResourceManager.WorkloadOrchestration/1.0.1) | [docs](/dotnet/api/overview/azure/ResourceManager.WorkloadOrchestration-readme) | GitHub [1.0.1](https://github.com/Azure/azure-sdk-for-net/tree/Azure.ResourceManager.WorkloadOrchestration_1.0.1/sdk/workloadorchestration/Azure.ResourceManager.WorkloadOrchestration/) |
 | Resource Management - Workloads | NuGet [1.1.2](https://www.nuget.org/packages/Azure.ResourceManager.Workloads/1.1.2)<br>NuGet [1.2.0-beta.1](https://www.nuget.org/packages/Azure.ResourceManager.Workloads/1.2.0-beta.1) | [docs](/dotnet/api/overview/azure/ResourceManager.Workloads-readme) | GitHub [1.1.2](https://github.com/Azure/azure-sdk-for-net/tree/Azure.ResourceManager.Workloads_1.1.2/sdk/workloads/Azure.ResourceManager.Workloads/)<br>GitHub [1.2.0-beta.1](https://github.com/Azure/azure-sdk-for-net/tree/Azure.ResourceManager.Workloads_1.2.0-beta.1/sdk/workloads/Azure.ResourceManager.Workloads/) |
 | Resource Management - Workloads SAP Virtual Instance | NuGet [1.0.0](https://www.nuget.org/packages/Azure.ResourceManager.WorkloadsSapVirtualInstance/1.0.0) | [docs](/dotnet/api/overview/azure/ResourceManager.WorkloadsSapVirtualInstance-readme) | GitHub [1.0.0](https://github.com/Azure/azure-sdk-for-net/tree/Azure.ResourceManager.WorkloadsSapVirtualInstance_1.0.0/sdk/workloadssapvirtualinstance/Azure.ResourceManager.WorkloadsSapVirtualInstance/) |
+| unknown | NuGet [1.0.0-beta.1](https://www.nuget.org/packages/Azure.ResourceManager.DigitalAssets/1.0.0-beta.1) |  | GitHub [1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-net/tree/Azure.ResourceManager.DigitalAssets_1.0.0-beta.1/sdk/digitalassets/Azure.ResourceManager.DigitalAssets/) |
 | .NET Function Templates | NuGet [1.0.2](https://www.nuget.org/packages/Azure.Functions.Cli.Workloads.Templates.DotNet/1.0.2) |  |  |
 | .NET Stack | NuGet [1.0.0-preview.4](https://www.nuget.org/packages/Azure.Functions.Cli.Workloads.DotNet/1.0.0-preview.4) |  |  |
 | App Configuration Extension | NuGet [8.6.0](https://www.nuget.org/packages/Microsoft.Azure.AppConfiguration.Functions.Worker/8.6.0)<br>NuGet [8.7.0-preview](https://www.nuget.org/packages/Microsoft.Azure.AppConfiguration.Functions.Worker/8.7.0-preview) |  |  |
@@ -588,6 +589,64 @@
 | Speech Extension ONNX Runtime | NuGet [1.53.1](https://www.nuget.org/packages/Microsoft.CognitiveServices.Speech.Extension.ONNX.Runtime/1.53.1) |  |  |
 | Speech Extension Telemetry | NuGet [1.53.1](https://www.nuget.org/packages/Microsoft.CognitiveServices.Speech.Extension.Telemetry/1.53.1) |  |  |
 | System Net Client Model | NuGet [1.0.0-beta.1](https://www.nuget.org/packages/System.Net.ClientModel/1.0.0-beta.1) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.AgentFrameworkMultiAgentGo/1.1.1) |  |  |
+| unknown | NuGet [1.0.2](https://www.nuget.org/packages/Azure.Functions.Templates.CosmosDbDotNet/1.0.2) |  |  |
+| unknown | NuGet [1.0.1](https://www.nuget.org/packages/Azure.Functions.Templates.CosmosDbGo/1.0.1) |  |  |
+| unknown | NuGet [1.0.1](https://www.nuget.org/packages/Azure.Functions.Templates.CosmosDbJavaScript/1.0.1) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.CosmosDbPython/1.1.1) |  |  |
+| unknown | NuGet [1.0.2](https://www.nuget.org/packages/Azure.Functions.Templates.CosmosDbTypeScript/1.0.2) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.DailyBlogHostedSkillPython/1.1.1) |  |  |
+| unknown | NuGet [1.0.2](https://www.nuget.org/packages/Azure.Functions.Templates.DurableFanOutFanInDotNet/1.0.2) |  |  |
+| unknown | NuGet [1.0.1](https://www.nuget.org/packages/Azure.Functions.Templates.DurableFanOutFanInGo/1.0.1) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.DurableFanOutFanInPython/1.1.1) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.DurableFanOutFanInTypeScript/1.1.1) |  |  |
+| unknown | NuGet [1.0.1](https://www.nuget.org/packages/Azure.Functions.Templates.DurableOrderProcessingDotNet/1.0.1) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.DurableOrderProcessingGo/1.1.1) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.DurableOrderProcessingPython/1.1.1) |  |  |
+| unknown | NuGet [1.0.3](https://www.nuget.org/packages/Azure.Functions.Templates.EventGridBlobDotNet/1.0.3) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.EventGridBlobGo/1.1.1) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.EventGridBlobJava/1.1.1) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.EventGridBlobJavaScript/1.1.1) |  |  |
+| unknown | NuGet [1.0.2](https://www.nuget.org/packages/Azure.Functions.Templates.EventGridBlobPowerShell/1.0.2) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.EventGridBlobPython/1.1.1) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.EventGridBlobTypeScript/1.1.1) |  |  |
+| unknown | NuGet [1.0.3](https://www.nuget.org/packages/Azure.Functions.Templates.EventHubsDotNet/1.0.3) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.EventHubsGo/1.1.1) |  |  |
+| unknown | NuGet [1.0.1](https://www.nuget.org/packages/Azure.Functions.Templates.EventHubsJava/1.0.1) |  |  |
+| unknown | NuGet [1.0.2](https://www.nuget.org/packages/Azure.Functions.Templates.EventHubsJavaScript/1.0.2) |  |  |
+| unknown | NuGet [1.0.1](https://www.nuget.org/packages/Azure.Functions.Templates.EventHubsPowerShell/1.0.1) |  |  |
+| unknown | NuGet [1.0.1](https://www.nuget.org/packages/Azure.Functions.Templates.EventHubsPython/1.0.1) |  |  |
+| unknown | NuGet [1.0.2](https://www.nuget.org/packages/Azure.Functions.Templates.EventHubsTypeScript/1.0.2) |  |  |
+| unknown | NuGet [1.0.1](https://www.nuget.org/packages/Azure.Functions.Templates.HttpDotNet/1.0.1) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.HttpGo/1.1.1) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.HttpJava/1.1.1) |  |  |
+| unknown | NuGet [1.0.1](https://www.nuget.org/packages/Azure.Functions.Templates.HttpPowerShell/1.0.1) |  |  |
+| unknown | NuGet [1.0.2](https://www.nuget.org/packages/Azure.Functions.Templates.HttpPython/1.0.2) |  |  |
+| unknown | NuGet [1.0.3](https://www.nuget.org/packages/Azure.Functions.Templates.HttpTerraformDotNet/1.0.3) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.HttpTypeScript/1.1.1) |  |  |
+| unknown | NuGet [1.0.2](https://www.nuget.org/packages/Azure.Functions.Templates.McpServerRemoteGo/1.0.2) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.PollingConnectorsDotNet/1.1.1) |  |  |
+| unknown | NuGet [1.0.5](https://www.nuget.org/packages/Azure.Functions.Templates.PollingConnectorsPython/1.0.5) |  |  |
+| unknown | NuGet [1.0.5](https://www.nuget.org/packages/Azure.Functions.Templates.PollingConnectorsTypeScript/1.0.5) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.RemoteMcpApimPython/1.1.1) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.ServiceBusDotNet/1.1.1) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.ServiceBusGo/1.1.1) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.ServiceBusPython/1.1.1) |  |  |
+| unknown | NuGet [1.0.3](https://www.nuget.org/packages/Azure.Functions.Templates.SimpleAgentDotNet/1.0.3) |  |  |
+| unknown | NuGet [1.0.1](https://www.nuget.org/packages/Azure.Functions.Templates.SimpleAgentJava/1.0.1) |  |  |
+| unknown | NuGet [1.0.3](https://www.nuget.org/packages/Azure.Functions.Templates.SimpleAgentPython/1.0.3) |  |  |
+| unknown | NuGet [1.0.1](https://www.nuget.org/packages/Azure.Functions.Templates.SimpleAgentTypeScript/1.0.1) |  |  |
+| unknown | NuGet [1.0.3](https://www.nuget.org/packages/Azure.Functions.Templates.SqlDotNet/1.0.3) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.SqlGo/1.1.1) |  |  |
+| unknown | NuGet [1.0.1](https://www.nuget.org/packages/Azure.Functions.Templates.SqlPython/1.0.1) |  |  |
+| unknown | NuGet [1.0.1](https://www.nuget.org/packages/Azure.Functions.Templates.SqlTypeScript/1.0.1) |  |  |
+| unknown | NuGet [1.0.2](https://www.nuget.org/packages/Azure.Functions.Templates.TimerDotNet/1.0.2) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.TimerGo/1.1.1) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.TimerJava/1.1.1) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.TimerJavaScript/1.1.1) |  |  |
+| unknown | NuGet [1.0.2](https://www.nuget.org/packages/Azure.Functions.Templates.TimerPowerShell/1.0.2) |  |  |
+| unknown | NuGet [1.1.1](https://www.nuget.org/packages/Azure.Functions.Templates.TimerPython/1.1.1) |  |  |
+| unknown | NuGet [1.0.1](https://www.nuget.org/packages/Azure.Functions.Templates.TimerTypeScript/1.0.1) |  |  |
 | Web PubSub Emulator | NuGet [1.0.0-beta.1](https://www.nuget.org/packages/Microsoft.Azure.WebPubSub.Emulator/1.0.0-beta.1) |  |  |
 | WebJobs Extension Cosmos DB Mongo | NuGet [1.2.2](https://www.nuget.org/packages/Microsoft.Azure.WebJobs.Extensions.AzureCosmosDb.Mongo/1.2.2)<br>NuGet [1.2.5-preview](https://www.nuget.org/packages/Microsoft.Azure.WebJobs.Extensions.AzureCosmosDb.Mongo/1.2.5-preview) |  |  |
 | WebJobs Extension MySQL | NuGet [1.0.133](https://www.nuget.org/packages/Microsoft.Azure.WebJobs.Extensions.MySql/1.0.133) |  |  |
